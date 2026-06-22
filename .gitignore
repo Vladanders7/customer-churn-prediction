@@ -1,0 +1,20 @@
+# data
+train.csv
+test.csv
+sample_submission.csv
+
+# submissions
+submission*.csv
+
+# CatBoost logs
+catboost_info/
+
+# notebooks checkpoints
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# system files
+.DS_Store
